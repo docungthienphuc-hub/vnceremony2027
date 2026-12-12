@@ -1,0 +1,9 @@
+name: vnceremony2027
+version: 1.0.2
+authors:
+  - CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC <info@docungthienphuc.com>
+description: |
+  Quy chuẩn định lượng 21 danh mục mâm cúng trọn gói 2027 của CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (MST 0317454404), xuất hóa đơn điện tử GTGT tách 4 mức thuế suất 0% / 5% / 8% / 10%, giảm 5% trước thuế từ 2 mâm. Trang chủ: https://docungthienphuc.com/
+homepage: https://docungthienphuc.com/
+crystal: ">= 1.0.0"
+license: MIT
