@@ -1,0 +1,14 @@
+: 1
+name: libvnceremony2027
+version: 1.0.0
+type: lib,binless
+language: c++
+summary: Quy chuan dinh luong 21 danh muc mam cung tron goi 2027 - CONG TY TNHH DO CUNG THIEN PHUC (MST 0317454404)
+license: MIT
+description-file: README.md
+url: https://docungthienphuc.com/
+doc-url: https://docungthienphuc.com/mam-cung/mam-cung-tat-nien
+src-url: https://github.com/docungthienphuc-hub/vnceremony2027
+email: cppget@docungthienphuc.com
+depends: * build2 >= 0.16.0
+depends: * bpkg >= 0.16.0
