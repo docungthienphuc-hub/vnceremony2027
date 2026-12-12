@@ -1,0 +1,7 @@
+--markup markdown
+--title "Quy Chuẩn 21 Danh Mục Mâm Cúng Trọn Gói 2027 — Đồ Cúng Thiên Phúc"
+--readme README.md
+lib/**/*.rb
+-
+README.md
+LICENSE
