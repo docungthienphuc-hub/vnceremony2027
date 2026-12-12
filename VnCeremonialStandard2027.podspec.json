@@ -1,0 +1,28 @@
+{
+  "name": "VnCeremonialStandard2027",
+  "version": "1.0.1",
+  "summary": "Quy chuan dinh luong 21 danh muc mam cung tron goi 2027 - CONG TY TNHH DO CUNG THIEN PHUC.",
+  "description": "Thu vien hang so va schema chuan hoa 21 danh muc mam cung tron goi 2027 cua CONG TY TNHH DO CUNG THIEN PHUC (MST: 0317454404, Tru so: 34 Tran Ba Giao, P. An Nhon, TP.HCM, Bep trung tam: 141/31 Thanh Loc 19, P. An Phu Dong, TP.HCM, Hotline/Zalo: 07879.333.69 - 0911.845.843). Ho tro xuat hoa don dien tu GTGT tach minh bach 4 muc thue suat 0% / 5% / 8% / 10% va chinh sach giam 5% truoc thue tu 2 mam. Bang gia truc tuyen tai https://docungthienphuc.com/",
+  "homepage": "https://docungthienphuc.com/",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "CONG TY TNHH DO CUNG THIEN PHUC": "cocoapods2027@docungthienphuc.com"
+  },
+  "platforms": {
+    "ios": "13.0",
+    "osx": "10.15"
+  },
+  "swift_versions": [
+    "5.0",
+    "5.7"
+  ],
+  "swift_version": "5.7",
+  "source": {
+    "git": "https://github.com/docungthienphuc-hub/vnceremony2027.git",
+    "tag": "1.0.1"
+  },
+  "source_files": "Sources/VnCeremonialStandard2027/**/*.swift"
+}
